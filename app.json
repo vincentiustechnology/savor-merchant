@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "Savor Merchant",
+    "slug": "savor-merchant-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.joel.savormerchant"
+    },
+    "android": {
+      "package": "com.joel.savormerchant",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Savor Merchant memakai lokasimu untuk menentukan lokasi toko."
+        }
+      ],
+      "expo-secure-store"
+    ],
+    "owner": "vincentiustechnologys-team",
+    "extra": {
+      "eas": {
+        "projectId": "cfb04852-1ac4-4bc8-a82c-c7222f253085"
+      }
+    }
+  }
+}
